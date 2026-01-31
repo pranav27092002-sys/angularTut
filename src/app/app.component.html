@@ -1,0 +1,13 @@
+<h1>
+  Hello {{ title }}, Welcome to <b><em>Getter-Setter</em></b>
+</h1>
+<div class="input">
+  <p>User Name: {{ name }}</p>
+  <input type="text" value="{{ name1 }}" id="inp" (input)="getInp($event)" />
+  <label for="inp">Gets & sets value</label><br />
+  <button id="gets" (click)="getsUser()">Click to add User name</button>
+  <button id="sets" (click)="setsUser()">Set User name</button>
+</div>
+<div>
+  <p-inputotp formControlName="otpInput" [integerOnly]="true" size="large" class="otp" [integerOnly]="true" size="large" [length]="6" inputMode="numeric"/>
+</div>
